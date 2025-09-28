@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Verificação de Idade</title>
+  <meta charset="utf-8">
+</head>
+<body>
+  <h2>Você tem 18 anos ou mais?</h2>
+  <button onclick="redirigir(true)">Sim</button>
+  <button onclick="redirigir(false)">Não</button>
+
+  <script>
+    function redirigir(resposta) {
+      if (resposta) {
+        window.location = "https://pay.kiwify.com.br/C3re9Ed?afid=HzAyCy3v";
+      } else {
+        document.body.innerHTML = "<h3>Acesso negado. Você precisa ser maior de idade.</h3>";
+      }
+    }
+  </script>
+</body>
+</html>
